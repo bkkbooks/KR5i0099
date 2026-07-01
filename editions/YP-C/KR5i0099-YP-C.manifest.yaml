@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0099/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5i0099/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 中極戒
+  date: '2015-08-29 17:59:13.202224'
+  source:
+    repository: kanripo
+    path: KR5i0099
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0099_001-YP-C.yaml, hash: 'sha256:5fe416fe8bceb322338d35cb76713b6ffb75842d1f1dfff440e3d3a9df11c32b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0099_001-YP-C.markers.yaml, hash: 'sha256:e0aaeb794f23ef0dd1f2c515e0dcc65ff577167086f1129bb13d67fff2e51fa7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: YP-C_KR5i0099_26zhangji-07-0062a
+    span:
+    - body
+    - 0
+    - 1653
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:0a497dec0f801e2106e2478ac2126d8937d7f5995abffb582dd0e18cbc717cce
