@@ -20,18 +20,18 @@ entity_encoding:
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 assets:
   parts:
-  - {seq: 1, filename: KR5i0099_001-YP-C.yaml, hash: 'sha256:5fe416fe8bceb322338d35cb76713b6ffb75842d1f1dfff440e3d3a9df11c32b'}
+  - {seq: 1, filename: KR5i0099_001-YP-C.yaml, hash: 'sha256:4f4805525b19dfc3c8d69d9bf11d35d5ff3166e73c72da57369a49dc71ad8d56'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR5i0099_001-YP-C.markers.yaml, hash: 'sha256:e0aaeb794f23ef0dd1f2c515e0dcc65ff577167086f1129bb13d67fff2e51fa7'}
+  - {seq: 1, role: markers, filename: assets/KR5i0099_001-YP-C.markers.yaml, hash: 'sha256:50605fe6d9af5d4a3815a237058951cc1d9082722e47517d6e05273aee653475'}
 table_of_contents:
 - ref:
     seq: 1
     marker_id: YP-C_KR5i0099_26zhangji-07-0062a
     span:
     - body
-    - 0
-    - 1653
+    - 3992
+    - 5645
   label: juan 001
   type: section
   level: 1
-hash: sha256:0a497dec0f801e2106e2478ac2126d8937d7f5995abffb582dd0e18cbc717cce
+hash: sha256:279c98df2d8dff3c3cc0e30adefb543f254a389780b663242673c853754127d6
